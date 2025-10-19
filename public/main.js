@@ -2,7 +2,7 @@
 
 function iniciarMusica() {
     if (!musicaFundo) {
-        musicaFundo = new Audio('../src/assets/audios/labubu.mp3');
+        musicaFundo = new Audio('src/assets/audios/labubu.mp3');
         musicaFundo.loop = true;
         musicaFundo.volume = 0.3;
     }
@@ -11,7 +11,7 @@ function iniciarMusica() {
     document.getElementById('btnMusica').style.display = 'none';
 }
     function tocarSom() {
-    const audio = new Audio('../src/assets/audios/click.wav');
+    const audio = new Audio('src/assets/audios/click.wav');
     audio.play();
     }
     let numeroCliques = 0;
