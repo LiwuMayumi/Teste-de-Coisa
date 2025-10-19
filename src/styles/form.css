@@ -1,0 +1,26 @@
+.forms {
+    width: 80dvw;
+    height: 80dvh;
+    display: flex;
+    flex-flow: row wrap;
+    color: var(--pc);
+    align-items: center;
+    justify-content: center;
+}
+.cima {
+    width: 21.4rem;
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+}
+.baixo {
+    width: 10rem;
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+}
+.imagem {
+    height: auto;
+    max-width: 100%;
+    width: 20%;
+    min-width: 15%;
+    padding-left: 30px;
+}

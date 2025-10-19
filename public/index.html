@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de confiança</title>
+    <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="favicon.ico?v=1" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" sizes="180x180">
+    <link rel="stylesheet" href="../src/styles/reset.css">
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <link rel="stylesheet" href="../src/styles/index.css">
+</head>
+<body>
+    <audio autoplay loop>
+    <source src="../src/assets/audios/labubu.wav" type="audio/wav">
+    </audio>
+    <main class="waguri">
+        <img class="imagem" class="spinning-image" src="../src/assets/images/miniwaguri.png" alt="Foto da Waguri Kaoruko de Kaoru Hana">
+        <div class="separar">
+            <p class="info">Kaoruku Waguri <strong>PRECISA DE 1000 REAIS</strong> para comprar bolos e doces, você ajudaria ela a comprar?</p>
+            <span id="contadorDisplay"></span>
+            <div id="resultado"></div>
+        <div class="botao">
+            <a href="../src/components/pages/form.html" class="button"> <img class="icon" src="../src/assets/images/happy.png">Sim</a>
+            <a href="#" onclick="processarClique(); return false;" id="linkClique" class="button"> <img class="icon" src="../src/assets/images/sad.png">Não</a>
+        </div>
+    </main>
+    <button onclick="iniciarMusica()" id="btnMusica">🎵 Iniciar Música</button>
+    <script src="main.js"></script>
+</body>
+</html>

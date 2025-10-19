@@ -1,0 +1,70 @@
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+a.button {
+    display: flex;
+    font-size: 1.5rem;
+    padding: 0.7rem 4rem;
+    border: 3px solid var(--sc);
+    border-radius: 30px;
+    color: var(--pc);
+    background-color: var(--bg);
+    text-decoration: none;
+    transition: transform 0.3s ease-in-out; 
+}
+.waguri {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    height: 80dvh;
+    width: 80dvw;
+}
+.imagem {
+    height: auto;
+    max-width: 100%;
+    width: 25%;
+    animation: spin 2s linear infinite; /* Adjust duration (2s) as needed */
+}
+.botao {
+    width: 30rem;
+    height: auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.botao a {
+    display: flex;
+}
+.icon {
+    width: 2.5rem;
+    padding: 0px 6px 0px 0px;
+}
+.info {
+    font-size: 1.5rem;
+    color: var(--pc);
+    justify-content: center;
+    align-items: center;
+    width: 30rem;
+}
+strong {
+    margin: 0px 5px;
+}
+#resultado {
+    color: hsl(0, 61%, 51%);
+    padding-bottom: 4rem;
+}
+#contadorDisplay {
+    font-size: 0rem;
+}
+.button:hover {
+  transform: scale(1.1);
+}
+.separar {
+    padding-left: 100px;
+}

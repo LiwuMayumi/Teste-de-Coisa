@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap');
+:root {
+    --bg: #0f0f0f;
+    --pc: #f1f1f1;
+    --sc: #282828;
+    font-family: "Roboto", sans-serif;
+}
+body {
+    background-color: var(--bg);
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
